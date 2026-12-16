@@ -36,7 +36,7 @@ JavaScript | jQuery | OAuth 2.0 | Python | Go
 
 - SQLD (SQL Developer)
 
-- [PCCP Java LV.3(Programmers Certified Coding Professional)](https://certi.programmers.co.kr/result/share/17291?utm_campaign=certi-issuance-share&utm_content=share&utm_medium=social&utm_source=community)
+- PCCP Java LV.3(Programmers Certified Coding Professional)
 
 [![Solved.ac
 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=tkdtn4657)](https://solved.ac/tkdtn4657)
