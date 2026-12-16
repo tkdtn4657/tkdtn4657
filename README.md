@@ -1,5 +1,6 @@
 ## Work Experience
-- (주) 제머나이소프트 ( 24.06.03 ~ 25.07.11 ) - 미디어 유통 관리 시스템(CMS) 개발 운영
+- (주) 에이치디에스 (26.06.15 ~ ) - 보고서 및 물리보안 플랫폼 백엔드 개발
+- (주) 제머나이소프트 ( 24.06.03 ~ 25.07.11 ) - 미디어 유통 관리 시스템(CMS) 풀스택 개발 운영
 - (주) 아이테크 ( 24.01.29 ~ 24.04.12 ) - 비대면 계약 시스템 백엔드 개발
 
 ## Contact
@@ -32,6 +33,8 @@ JavaScript | jQuery | OAuth 2.0 | Python | Go
 ## Qualifications
 
 - 정보처리기사
+
+- SQLD (SQL Developer)
 
 - [PCCP Java LV.3(Programmers Certified Coding Professional)](https://certi.programmers.co.kr/result/share/17291?utm_campaign=certi-issuance-share&utm_content=share&utm_medium=social&utm_source=community)
 
